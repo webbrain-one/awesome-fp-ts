@@ -11,6 +11,7 @@ If you think something should be added, please create a new issue.
 # Getting started
 * [Mostly adequate guide to FP-TS](https://cjonas.gitbook.io/mostly-adequate-fp-ts/) 
 * [Book: Introduction to Functional Programming by Giulio Canti](https://github.com/enricopolanski/functional-programming)
+* [Web Village Voyage Functional Programming Playlist](https://www.youtube.com/playlist?list=PLuPevXgCPUIMbCxBEnc1dNwboH6e2ImQo)
 * [Eq](https://github.com/gcanti/talks/blob/master/blog_posts/Mar_11.md)
 * [Ord](https://github.com/gcanti/talks/blob/master/blog_posts/Mar_13.md)
 * [Semigroup](https://github.com/gcanti/talks/blob/master/blog_posts/Mar_15.md)
